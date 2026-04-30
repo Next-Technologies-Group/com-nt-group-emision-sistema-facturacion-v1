@@ -1,0 +1,31 @@
+Plataforma de Timbrado Next Technologies — CFDI 4.0
+Copyright (C) 2024-2026 Next Technologies
+
+========================================================================
+
+This product incorporates the following third-party software:
+
+------------------------------------------------------------------------
+iText 5.5.13.3
+  Copyright (C) 1999-2022 by iText Group NV
+  Homepage:   https://itextpdf.com
+  Source:     https://github.com/itext/itextpdf
+  License:    GNU Affero General Public License version 3,
+              with additional terms per Section 7
+              (see http://itextpdf.com/terms-of-use/)
+
+  IMPORTANT — Section 7(b) requirement:
+  A covered work must retain the producer line in every PDF that is
+  created or manipulated using iText. This software complies with this
+  requirement by not removing the producer metadata that iText adds
+  automatically to every generated PDF document.
+
+------------------------------------------------------------------------
+
+Source code of this project is publicly available at:
+https://github.com/Next-Technologies-Group/com-nt-group-emision-sistema-facturacion-v1
+
+In accordance with Section 13 of the GNU Affero General Public License,
+any user interacting with this software remotely through a computer
+network may obtain the complete Corresponding Source of this version by
+accessing the URL above at no charge.

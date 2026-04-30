@@ -1,0 +1,644 @@
+{
+    "cfdiDTO": {
+        "serie": "F",
+        "folio": "3",
+        "fecha": "2022-02-10T00:00:00",
+        "formaPago": "03",
+        "informacionGlobal": {
+            "periodicidad": "01",
+            "meses": "01",
+            "anio": "2022"
+        },
+        "cfdiRelacionados": [
+            {
+                "uuid": [
+                    "FFFFFFFF-5499-4265-A27A-1C5BCAC3AD10",
+                    "FFFFFFFF-5499-4265-A27A-1C5BCAC3AD10"
+                ],
+                "tipoRelacion": "01"
+            },
+            {
+                "uuid": [
+                    "FFFFFFFF-5499-4265-A27A-1C5BCAC3AD10",
+                    "FFFFFFFF-5499-4265-A27A-1C5BCAC3AD10"
+                ],
+                "tipoRelacion": "02"
+            }
+        ],
+        "exportacion": "02",
+        "condicionesDePago": "sin condición de pago",
+        "granTotal": 15612.00,
+        "total": 15612.00,
+        "subTotal": 15000.00,
+        "descuento": 0,
+        "notas": "",
+        "moneda": "MXN",
+        "tipoCambio": 1,
+        "lugarExpedicion": "03810",
+        "tipoCfdi": "FACTURA",
+        "metodoPago": "PUE",
+        "emisor": {
+            "rfc": "CACX7605101P8",
+            "regimenFiscal": "626",
+            "nombre": "EMISOR GENERICO S.A DE C.V",
+            "facAtrAdquirente": null
+        },
+        "receptor": {
+            "rfc": "XAXX010101000",
+            "nombre": "Receptor Generico",
+            "numRegIdTrib": null,
+            "usoCFDI": "G03",
+            "residenciaFiscal": null,
+            "calle": null,
+            "noExterior": null,
+            "noInterior": null,
+            "colonia": null,
+            "municipio": null,
+            "estado": null,
+            "pais": null,
+            "domicilioFiscal": "03810",
+            "regimenFiscal": "601",
+            "email": "ejemplo.email@next-technologies.com.mx"
+        },
+        "conceptos": [
+            {
+                "cantidad": 1,
+                "claveUnidad": "48",
+                "unidad": null,
+                "noIdentificacion": null,
+                "descripcion": "desc concepto",
+                "valorUnitario": 15000.00,
+                "importe": 15000.00,
+                "descuento": 0,
+                "claveProdServ": "01010101",
+                "objetoImp": "02",
+                "complementosConcepto": {
+                    "iedu": {
+                        "nombreAlumno": "Juanito Perez",
+                        "curp": "BAMJ1907HHGRX06",
+                        "nivelEducativo": "Primara",
+                        "autRVOE": "13PES00017",
+                        "rfcPago": "MAVM900610EU6"
+                    }
+                },
+                "aCuentaTerceros": {
+                    "rfcACuentaTerceros": "XAXX010101000",
+                    "nombreACuentaTerceros": "A CUENTA DE TERCEROS S.A DE C.V",
+                    "regimenFiscalACuentaTerceros": "601",
+                    "domicilioFiscalACuentaTerceros": "O3800"
+                },
+                "cuentaPredial": [
+                    {
+                        "numero": "1234"
+                    },
+                    {
+                        "numero": "5678"
+                    }
+                ],
+                "informacionAduanera": [
+                    {
+                        "numeroPedimento": "1234"
+                    },
+                    {
+                        "numeroPedimento": "5678"
+                    }
+                ],
+                "impuestos": {
+                    "traslados": [
+                        {
+                            "base": 15000.00,
+                            "impuesto": "002",
+                            "tipoFactor": "Tasa",
+                            "tasaoCuota": 0.16,
+                            "importe": 2400.00
+                        }
+                    ],
+                    "retenciones": [
+                        {
+                            "base": 15000.00,
+                            "impuesto": "002",
+                            "tipoFactor": "Tasa",
+                            "tasaoCuota": 0.1067,
+                            "importe": 1600.50
+                        },
+                        {
+                            "base": 15000.00,
+                            "impuesto": "001",
+                            "tipoFactor": "Tasa",
+                            "tasaoCuota": 0.0125,
+                            "importe": 187.50
+                        }
+                    ]
+                }
+            }
+        ],
+        "impuestos": {
+            "totalImpuestosRetenidos": 1788.00,
+            "totalImpuestosTrasladados": 2400.00,
+            "retenciones": [
+                {
+                    "impuesto": "002",
+                    "tipoFactor": "Tasa",
+                    "tasaoCuota": 0.1067,
+                    "importe": 1600.50
+                },
+                {
+                    "impuesto": "001",
+                    "tipoFactor": "Tasa",
+                    "tasaoCuota": 0.0125,
+                    "importe": 187.50
+                }
+            ],
+            "traslado": [
+                {
+                    "impuesto": "002",
+                    "tipoFactor": "Tasa",
+                    "tasaoCuota": 0.16,
+                    "importe": 2400.00,
+                    "base": 15000.00
+                }
+            ]
+        },
+        "impuestosLocales": {
+            "totalImpuestosRetenidos": 0,
+            "totalImpuestosTrasladados": 30,
+            "trasladoLocales": [
+                {
+                    "impuesto": "DSA",
+                    "tasa": 3000,
+                    "importe": 30
+                }
+            ]
+        },
+        "complementos": {
+            "leyendasFiscales": {
+                "leyenda": [
+                    {
+                        "disposicionFiscal": "ISR",
+                        "norma": "133",
+                        "textoLeyenda": "Efectos fiscales al pago"
+                    },
+                    {
+                        "disposicionFiscal": "IVA",
+                        "norma": "32",
+                        "textoLeyenda": "Impuesto retenido de conformidad con la Ley del Impuesto al Valor Agregado"
+                    }
+                ]
+            },
+            "cartaPorte": {
+                "transpInternac": "No",
+                "totalDistRec": 2,
+                "ubicaciones": {
+                    "ubicacion": [
+                        {
+                            "idUbicacion": "OR101010",
+                            "tipoUbicacion": "Origen",
+                            "rfcRemitenteDestinatario": "EKU9003173C9",
+                            "fechaHoraSalidaLlegada": "2021-11-01T00:00:00",
+                            "domicilio": {
+                                "calle": "Calle Avenida del Trabajo",
+                                "numeroExterior": "214",
+                                "colonia": "0347",
+                                "localidad": "23",
+                                "referencia": "casa blanca 1",
+                                "municipio": "004",
+                                "estado": "COA",
+                                "pais": "MEX",
+                                "codigoPostal": "25350"
+                            }
+                        },
+                        {
+                            "idUbicacion": "DE202020",
+                            "tipoUbicacion": "Destino",
+                            "rfcRemitenteDestinatario": "AAA010101AAA",
+                            "fechaHoraSalidaLlegada": "2021-11-01T01:00:00",
+                            "distanciaRecorrida": 1,
+                            "domicilio": {
+                                "calle": "calle",
+                                "numeroExterior": "214",
+                                "colonia": "0347",
+                                "localidad": "23",
+                                "referencia": "casa blanca 2",
+                                "municipio": "004",
+                                "estado": "COA",
+                                "pais": "MEX",
+                                "codigoPostal": "25350"
+                            }
+                        },
+                        {
+                            "idUbicacion": "DE202021",
+                            "tipoUbicacion": "Destino",
+                            "rfcRemitenteDestinatario": "AAA010101AAA",
+                            "fechaHoraSalidaLlegada": "2021-11-01T01:00:00",
+                            "distanciaRecorrida": 1,
+                            "domicilio": {
+                                "calle": "calle",
+                                "numeroExterior": "214",
+                                "colonia": "0347",
+                                "localidad": "23",
+                                "referencia": "casa blanca 3",
+                                "municipio": "004",
+                                "estado": "COA",
+                                "pais": "MEX",
+                                "codigoPostal": "25350"
+                            }
+                        }
+                    ]
+                },
+                "mercancias": {
+                    "pesoBrutoTotal": 2,
+                    "unidadPeso": "XBX",
+                    "numTotalMercancias": 2,
+                    "mercancia": [
+                        {
+                            "bienesTransp": "11121900",
+                            "descripcion": "Productos de perfumería",
+                            "cantidad": 1,
+                            "claveUnidad": "XBX",
+                            "pesoEnKg": 1,
+                            "materialPeligroso": "Sí",
+                            "cveMaterialPeligroso": "M0001",
+                            "embalaje": "4H2",
+                            "pedimentos": [
+                                {
+                                    "pedimento": "AAAA"
+                                },
+                                {
+                                    "pedimento": "BBBB"
+                                }
+                            ],
+                            "guiasIdentificacion": [
+                                {
+                                    "numeroGuiaIdentificacion": "12345",
+                                    "descripGuiaIdentificacion": "Descripcion",
+                                    "pesoGuiaIdentificacion": 25
+                                },
+                                {
+                                    "numeroGuiaIdentificacion": "12345",
+                                    "descripGuiaIdentificacion": "Descripcion",
+                                    "pesoGuiaIdentificacion": 25
+                                }
+                            ],
+                            "cantidadTransporta": [
+                                {
+                                    "cantidad": 1,
+                                    "idOrigen": "OR101010",
+                                    "idDestino": "DE202020"
+                                }
+                            ],
+                            "detalleMercancia": {
+                                "unidadPesoMerc": "XAXB",
+                                "pesoBruto": 23,
+                                "pesoNeto": 23,
+                                "pesoTara": 23,
+                                "numPiezas": 2
+                            }
+                        },
+                        {
+                            "bienesTransp": "11121900",
+                            "descripcion": "Productos de perfumería",
+                            "cantidad": 1,
+                            "claveUnidad": "XBX",
+                            "pesoEnKg": 1,
+                            "materialPeligroso": "Sí",
+                            "cveMaterialPeligroso": "M0001",
+                            "embalaje": "4H2",
+                            "cantidadTransporta": [
+                                {
+                                    "cantidad": 1,
+                                    "idOrigen": "OR101010",
+                                    "idDestino": "DE202021"
+                                }
+                            ]
+                        }
+                    ],
+                    "autotransporte": {
+                        "permSCT": "TPAF01",
+                        "numPermisoSCT": "NumPermisoSCT",
+                        "identificacionVehicular": {
+                            "configVehicular": "VL",
+                            "placaVM": "plac892",
+                            "anioModeloVM": 2020
+                        },
+                        "seguros": {
+                            "aseguraRespCivil": "SW Seguros",
+                            "polizaRespCivil": "123456789",
+                            "aseguraCarga": "SW Seguros",
+                            "aseguraMedAmbiente": "SW Seguros Ambientales",
+                            "polizaMedAmbiente": "123456789"
+                        },
+                        "remolques": {
+                            "remolque": [
+                                {
+                                    "subTipoRem": "CTR021",
+                                    "placa": "ABC123"
+                                },
+                                {
+                                    "subTipoRem": "CTR021",
+                                    "placa": "ABC123"
+                                }
+                            ]
+                        }
+                    },
+                    "transporteMaritimo": {
+                        "permSCT": "TPAF01",
+                        "numPermisoSCT": "NumPermisoSCT",
+                        "contenedor": [
+                            {
+                                "matriculaContenedor": "1234",
+                                "tipoContenedor": "ABC",
+                                "numPrecinto": "123"
+                            }
+                        ]
+                    },
+                    "transporteAereo": {
+                        "permSCT": "TPAF01",
+                        "numPermisoSCT": "NumPermisoSCT",
+                        "matriculaAeronave": "1234",
+                        "nombreAseg": "asegu",
+                        "numPolizaSeguro": "11233",
+                        "numeroGuia": "123"
+                    },
+                    "transporteFerroviario": {
+                        "tipoDeServicio": "XC",
+                        "tipoDeTrafico": "AD",
+                        "nombreAseg": "ASEGURADORA",
+                        "numPolizaSeguro": "11233",
+                        "derechosDePaso": [
+                            {
+                                "tipoDerechoDePaso": "TD1",
+                                "kilometrajePagado": "34"
+                            }
+                        ],
+                        "carro": [
+                            {
+                                "tipoCarro": "AB1",
+                                "matriculaCarro": "ddad",
+                                "guiaCarro": "adaf",
+                                "toneladasNetasCarro": 33
+                            }
+                        ]
+                    }
+                },
+                "figuraTransporte": {
+                    "tiposFigura": [
+                        {
+                            "tipoFigura": "01",
+                            "rfcFigura": "VAAM130719H60",
+                            "numLicencia": "a234567890",
+                            "domicilio": {
+                                "calle": "calle",
+                                "numeroExterior": "214",
+                                "colonia": "0347",
+                                "localidad": "23",
+                                "referencia": "casa blanca 3",
+                                "municipio": "004",
+                                "estado": "COA",
+                                "pais": "MEX",
+                                "codigoPostal": "25350"
+                            },
+                            "partesTransporte": [
+                                {
+                                    "parteTransporte": "e333"
+                                },
+                                {
+                                    "parteTransporte": "b333"
+                                },
+                                {
+                                    "parteTransporte": "e333"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            "comercioExterior": {
+                "motivoTraslado": "01",
+                "tipoOperacion": "02",
+                "claveDePedimento": "A1",
+                "certificadoOrigen": null,
+                "numCertificadoOrigen": "12345",
+                "numExportadorConfiable": "6789",
+                "incoterm": "EXW",
+                "subdivision": 2,
+                "observaciones": "observaciones",
+                "tipoCambioUSD": 19.2,
+                "totalUSD": 300,
+                "emisor": {
+                    "curp": null,
+                    "domicilio": {
+                        "calle": "calle emisor",
+                        "numeroExterior": "num exte emisor",
+                        "numeroInterior": "num inte emisor",
+                        "colonia": "0751",
+                        "localidad": "01",
+                        "referencia": "referencia emisor",
+                        "municipio": "001",
+                        "estado": "HID",
+                        "pais": "MEX",
+                        "codigoPostal": "42730"
+                    }
+                },
+                "propietario": [
+                    {
+                        "numRegIdTrib": "12345",
+                        "residenciaFiscal": "ABW"
+                    },
+                    {
+                        "numRegIdTrib": "6789",
+                        "residenciaFiscal": "AIA"
+                    }
+                ],
+                "receptor": {
+                    "numRedIdTrib": "1234",
+                    "domicilio": {
+                        "calle": "calle recep",
+                        "numeroExterior": "num ext recept",
+                        "numeroInterior": "num inte recep",
+                        "colonia": "colonia recep",
+                        "localidad": "localidad recept",
+                        "referencia": "refere",
+                        "municipio": "municipio recept",
+                        "estado": "estado recep",
+                        "pais": "AFG",
+                        "codigoPostal": "3444"
+                    }
+                },
+                "destinatario": [
+                    {
+                        "numRedIdTrib": "1234",
+                        "nombre": "nombre",
+                        "domicilio": [
+                            {
+                                "calle": "c",
+                                "numeroExterior": "ne",
+                                "numeroInterior": "ni",
+                                "colonia": "c",
+                                "localidad": "l",
+                                "referencia": "r",
+                                "municipio": "m",
+                                "estado": "e",
+                                "pais": "AGO",
+                                "codigoPostal": "22"
+                            },
+                            {
+                                "calle": "call",
+                                "numeroExterior": "1",
+                                "numeroInterior": "1",
+                                "colonia": "0751",
+                                "localidad": "01",
+                                "referencia": "re",
+                                "municipio": "001",
+                                "estado": "HID",
+                                "pais": "MEX",
+                                "codigoPostal": "42730"
+                            }
+                        ]
+                    }
+                ],
+                "mercancias": {
+                    "mercancia": [
+                        {
+                            "noIdentificacion": "1234",
+                            "fraccionArancelaria": "01012101",
+                            "cantidadAduana": 3,
+                            "unidadAduana": "01",
+                            "valorUnitarioAduana": 3,
+                            "valorDolares": 3,
+                            "descripcionesEspecificas": [
+                                {
+                                    "marca": "marca",
+                                    "modelo": "modelo",
+                                    "subModelo": "submodelo",
+                                    "numeroSerie": "serie"
+                                },
+                                {
+                                    "marca": "marca 2",
+                                    "modelo": "modelo 2",
+                                    "subModelo": "sub modelo 2",
+                                    "numeroSerie": "serie 2"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            "donatarias": {
+                "noAutorizacion": "123445",
+                "fechaAutorizacion": "2022-02-10T00:00:00",
+                "leyenda": "Leyenda de donatarias"
+            },
+            "ine": {
+                "entidad": [
+                    {
+                        "contabilidad": [
+                            {
+                                "idContabilidad": 123456
+                            }
+                        ],
+                        "claveEntidad": "BCN",
+                        "ambito": "Local"
+                    }
+                ],
+                "tipoProceso": "Campaña",
+                "tipoComite": null,
+                "idContabilidad": null
+            },
+            "complementoPago": {
+                "pago": [
+                    {
+                        "fechaPago": "2020-02-20T00:29:33",
+                        "formaDePagoP": "01",
+                        "monedaP": "MXN",
+                        "tipoCambioP": "1.19",
+                        "monto": 200,
+                        "numOperacion": "12345-A",
+                        "rfcEmisorCtaOrd": "MAVM900610EU6",
+                        "nomBancoOrdExt": "Deutsche Bank",
+                        "ctaOrdenante": "123456789865",
+                        "rfcEmisorCtaBen": "CTE9076DA090",
+                        "ctaBeneficiario": "890876590",
+                        "tipoCadPago": "01",
+                        "certPago": "267678098786655",
+                        "cadPago": "C9Db2xvclNwYWNlL0RldmljZVJHQi9TdWJ0eXBlL0ltYWdlL0hlaWdodCAxMjMvRmlsdGVyL0RDVERlY29kZS9U",
+                        "selloPago": "C9Db2xvclNwYWNlL0RldmljZVJHQi9TdWJ0eXBlL0ltYWdlL0hlaWdodCAxMjMvRmlsdGVyL0RDVERlY29kZS9U",
+                        "documentoRelacionado": [
+                            {
+                                "impuestosDR": {
+                                    "retencionesDR": {
+                                        "retencionDR": [
+                                            {
+                                                "baseDR": 100.00,
+                                                "impuestoDR": "002",
+                                                "tipoFactorDR": "Tasa",
+                                                "tasaOCuotaDR": 0.160000,
+                                                "importeDR": 1000
+                                            }
+                                        ]
+                                    },
+                                    "trasladosDR": {
+                                        "trasladoDR": [
+                                            {
+                                                "baseDR": 100.00,
+                                                "impuestoDR": "002",
+                                                "tipoFactorDR": "Tasa",
+                                                "tasaOCuotaDR": 0.160000,
+                                                "importeDR": 1000
+                                            }
+                                        ]
+                                    }
+                                },
+                                "idDocumento": "FFFFFFFF-2B41-48A5-B9F8-91EDD983846A",
+                                "serie": "F",
+                                "folio": null,
+                                "monedaDR": "MXN",
+                                "equivalenciaDR": 21.00,
+                                "numParcialidad": 3,
+                                "impSaldoAnt": 400.2,
+                                "impPagado": 200,
+                                "impSaldoInsoluto": 200.2,
+                                "objetoImpDR": "02"
+                            }
+                        ],
+                        "impuestosP": {
+                            "retencionesP": {
+                                "retencionP": [
+                                    {
+                                        "impuestoP": "003",
+                                        "importeP": 100.00
+                                    }
+                                ]
+                            },
+                            "trasladosP": {
+                                "trasladoP": [
+                                    {
+                                        "baseP": 100.00,
+                                        "impuestoP": "002",
+                                        "tipoFactorP": "Tasa",
+                                        "tasaOCuotaP": 0.160000,
+                                        "importeP": 100.00
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ],
+                "totales": {
+                    "totalRetencionesIVA": 100.00,
+                    "totalRetencionesISR": 100.00,
+                    "totalRetencionesIEPS": 100.00,
+                    "totalTrasladosBaseIVA16": 100.00,
+                    "totalTrasladosImpuestoIVA16": 100.00,
+                    "totalTrasladosBaseIVA8": 100.00,
+                    "totalTrasladosImpuestoIVA8": 100.00,
+                    "totalTrasladosBaseIVA0": 100.00,
+                    "totalTrasladosImpuestoIVA0": 100.00,
+                    "totalTrasladosBaseIVAExento": 100.00,
+                    "montoTotalPagos": 100.00
+                }
+            }
+        }
+    },
+    "claveProducto": "",
+    "keyNameCertificado": "0bcb5f12-9031-3e4a-86c7-6f5c4185938c63307195-1b37-3701-8408-a9913e2e7310"
+}

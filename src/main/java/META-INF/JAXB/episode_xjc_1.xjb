@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<bindings version="2.1" xmlns="http://java.sun.com/xml/ns/jaxb">
+  <!--
+
+Este archivo ha sido generado por la arquitectura JavaTM para la implantación de la referencia de enlace (JAXB) XML v2.3.2 
+Visite <a href="https://javaee.github.io/jaxb-v2/">https://javaee.github.io/jaxb-v2/</a> 
+Todas las modificaciones realizadas en este archivo se perderán si se vuelve a compilar el esquema de origen. 
+<<<<<<< HEAD
+Generado el: 2023.04.27 a las 05:37:38 PM CDT 
+=======
+Generado el: 2023.12.15 a las 06:39:58 PM CST 
+>>>>>>> master
+
+  -->
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.sat.gob.mx/cfd/4">
+    <schemaBindings map="false">
+      <package name="com.ntgroup.emision.sistemafacturacion.dto"/>
+    </schemaBindings>
+    <bindings scd="tns:Comprobante">
+      <class ref="com.ntgroup.emision.sistemafacturacion.dto.Comprobante"/>
+    </bindings>
+  </bindings>
+<<<<<<< HEAD
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.sat.gob.mx/CartaPorte20">
+=======
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.sat.gob.mx/CartaPorte30">
+>>>>>>> master
+    <schemaBindings map="false">
+      <package name="com.ntgroup.emision.sistemafacturacion.dto"/>
+    </schemaBindings>
+    <bindings scd="tns:CartaPorte">
+      <class ref="com.ntgroup.emision.sistemafacturacion.dto.CartaPorte"/>
+    </bindings>
+  </bindings>
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.sat.gob.mx/Pagos20">
+    <schemaBindings map="false">
+      <package name="com.ntgroup.emision.sistemafacturacion.dto"/>
+    </schemaBindings>
+    <bindings scd="tns:Pagos">
+      <class ref="com.ntgroup.emision.sistemafacturacion.dto.Pagos"/>
+    </bindings>
+  </bindings>
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.sat.gob.mx/ine">
+    <schemaBindings map="false">
+      <package name="com.ntgroup.emision.sistemafacturacion.dto"/>
+    </schemaBindings>
+    <bindings scd="tns:INE">
+      <class ref="com.ntgroup.emision.sistemafacturacion.dto.INE"/>
+    </bindings>
+  </bindings>
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.sat.gob.mx/implocal">
+    <schemaBindings map="false">
+      <package name="com.ntgroup.emision.sistemafacturacion.dto"/>
+    </schemaBindings>
+    <bindings scd="tns:ImpuestosLocales">
+      <class ref="com.ntgroup.emision.sistemafacturacion.dto.ImpuestosLocales"/>
+    </bindings>
+  </bindings>
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.sat.gob.mx/nomina12">
+    <schemaBindings map="false">
+      <package name="com.ntgroup.emision.sistemafacturacion.dto"/>
+    </schemaBindings>
+    <bindings scd="tns:Nomina">
+      <class ref="com.ntgroup.emision.sistemafacturacion.dto.Nomina"/>
+    </bindings>
+  </bindings>
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.sat.gob.mx/leyendasFiscales">
+    <schemaBindings map="false">
+      <package name="com.ntgroup.emision.sistemafacturacion.dto"/>
+    </schemaBindings>
+    <bindings scd="tns:LeyendasFiscales">
+      <class ref="com.ntgroup.emision.sistemafacturacion.dto.LeyendasFiscales"/>
+    </bindings>
+  </bindings>
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.sat.gob.mx/ComercioExterior11">
+    <schemaBindings map="false">
+      <package name="com.ntgroup.emision.sistemafacturacion.dto"/>
+    </schemaBindings>
+    <bindings scd="tns:ComercioExterior">
+      <class ref="com.ntgroup.emision.sistemafacturacion.dto.ComercioExterior"/>
+    </bindings>
+  </bindings>
+<<<<<<< HEAD
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.sat.gob.mx/detallista">
+    <schemaBindings map="false">
+      <package name="com.ntgroup.emision.sistemafacturacion.dto"/>
+    </schemaBindings>
+    <bindings scd="tns:detallista">
+      <class ref="com.ntgroup.emision.sistemafacturacion.dto.Detallista"/>
+    </bindings>
+  </bindings>
+=======
+>>>>>>> master
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.sat.gob.mx/donat">
+    <schemaBindings map="false">
+      <package name="com.ntgroup.emision.sistemafacturacion.dto"/>
+    </schemaBindings>
+    <bindings scd="tns:Donatarias">
+      <class ref="com.ntgroup.emision.sistemafacturacion.dto.Donatarias"/>
+    </bindings>
+  </bindings>
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.sat.gob.mx/iedu">
+    <schemaBindings map="false">
+      <package name="com.ntgroup.emision.sistemafacturacion.dto"/>
+    </schemaBindings>
+    <bindings scd="tns:instEducativas">
+      <class ref="com.ntgroup.emision.sistemafacturacion.dto.InstEducativas"/>
+    </bindings>
+  </bindings>
+</bindings>
+<<<<<<< HEAD
+
+=======
+>>>>>>> master

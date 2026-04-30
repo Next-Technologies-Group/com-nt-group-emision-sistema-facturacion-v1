@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante
+    Certificado="MIIFyDCCA7CgAwIBAgIUMzAwMDEwMDAwMDA0MDAwMDI0NDMwDQYJKoZIhvcNAQELBQAwggErMQ8wDQYDVQQDDAZBQyBVQVQxLjAsBgNVBAoMJVNFUlZJQ0lPIERFIEFETUlOSVNUUkFDSU9OIFRSSUJVVEFSSUExGjAYBgNVBAsMEVNBVC1JRVMgQXV0aG9yaXR5MSgwJgYJKoZIhvcNAQkBFhlvc2Nhci5tYXJ0aW5lekBzYXQuZ29iLm14MR0wGwYDVQQJDBQzcmEgY2VycmFkYSBkZSBjYWRpejEOMAwGA1UEEQwFMDYzNzAxCzAJBgNVBAYTAk1YMRkwFwYDVQQIDBBDSVVEQUQgREUgTUVYSUNPMREwDwYDVQQHDAhDT1lPQUNBTjERMA8GA1UELRMIMi41LjQuNDUxJTAjBgkqhkiG9w0BCQITFnJlc3BvbnNhYmxlOiBBQ0RNQS1TQVQwHhcNMTkwNjE3MjA0MDUxWhcNMjMwNjE3MjA0MDUxWjCB7zEqMCgGA1UEAxMhWEVOT04gSU5EVVNUUklBTCBBUlRJQ0xFUyBTIERFIENWMSowKAYDVQQpEyFYRU5PTiBJTkRVU1RSSUFMIEFSVElDTEVTIFMgREUgQ1YxKjAoBgNVBAoTIVhFTk9OIElORFVTVFJJQUwgQVJUSUNMRVMgUyBERSBDVjElMCMGA1UELRMcWElBMTkwMTI4SjYxIC8gS0FITzY0MTEwMUIzOTEeMBwGA1UEBRMVIC8gS0FITzY0MTEwMUhOVExLUzA2MSIwIAYDVQQLExlYZW5vbiBJbmR1c3RyaWFsIEFydGljbGVzMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiJQ5YcSgjwsGf29+3go7VGdtMZCcH9wUpn46ZMAlFwUojnCPTvwJ3+cSwjqJnw8ahr3DuRwekvGR4BJAb5b9Xi8kyoiWtwcGOSWxO38Bp9J1e/BO9HMbQBPAtLDuG47oqnH8zWLOeaoYRJDpARw4RX1ko2+9tbj0ntBtM7Vk1E8EWiA/h2Meq0LIv1+ySGTUrEW46FM01J5pzELv5XupBghuJxR5DG9fiOW7u3dR5s3tZoVLwA1KdjJtY0mmnfCwxg6i5AqhvY+FAI5D6CF6/lHA8PWg63WasvrhuIv70xCLjgPT/j00ZcPrLvBf1DefGVic980Ch/SDvC+MdJ1F5wIDAQABox0wGzAMBgNVHRMBAf8EAjAAMAsGA1UdDwQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAgEACjfTPoKY2N5MxjmAMltd5XZCV1vgAwEtrIRYTodhE8R0Tp1QanAXb0luPyBv5hIXWK4VqAI4fcTtP+n7kkrwfha6ErkPWFNJWJm8ZsMmby/3WgVoJkOFyRYQqr5Il3N6wMa5kiDBtDRbqB3iEXmvtrvjWSHyxAER+zo3jWGFlhBZ0nQNRtjx8sPFihVc5TUH682HJiU4oWvT63Dnra8ncqiW/uCuY86crnUq0fW7Lw/3+PY5xXjNxR/Hh3sUPITfJrGaLWurD1J9npr9yGAJ6t9zrhhZnepIC0DUMc5+j4pg1DrO32jzwUOLQqErDizh84NoJCWwbg+US8wi3zD0ZKiDv7XsTNWAW2Ap2JkzykKHjFTZiEm3uZOkJNfcu3o+kefr5HfXFT+iN9K5FUEhaQwgUeZBRJ8V5F6gmhz3d6ixVbiZoFNhYR8e2k8gF9gGrVMrEbJGQrl+6+ZYQLFiauXeG7fu1svk19PuyredRJGnseJqyV4RzcRGhJA+cLnmpdDOTEhignnvnhEuY6HVRYYXhOTyeeluET7KRCxbJGqO7TdWgjrHL3HRbNE4NY5GAdOZuLaWxElG5ZVCHqtG0Nh7UQAhcz+EKyZBAewv5XuH0OomZXw6mM2mY2soL6z1224NusM8/BbJcYTQUlAEKblEChhGK1XlxiVOU2nc9KE="
+    Descuento="0"
+    Exportacion="01"
+    Fecha="2022-03-07T12:00:00"
+    Folio="995944"
+    FormaPago="01"
+    LugarExpedicion="03810"
+    MetodoPago="PUE"
+    Moneda="MXN"
+    NoCertificado="30001000000400002443"
+    Sello="iGzFZt0clMOjEea/9GO9+pbYeg873sHoVPXQ+grC7qU2VuYQw1f/QfDv6JiQyAD+ftZExWhQWvwoBvkgeTDZO+Eorp5/KjyIFOt03dnIc+aK8mKa9OMPuEAhDpS6E175DD+GNOCgjd0AIOaZQaVhA2/wApDVptVBBbXlz4pO5gbDsGvg2DGtdHy8LDySFzj/IDXY19ZsMuoyNjyALXkn1ZdKxAagIR16ulHHR1qcB2UuqBlPa5njBEKLKui1UvQAPNOruNjXgYmVxzBM+f0ARiCtejibDh/IAW3a5XbJ7bhzZ6mgbiOA1fXU+06TmLpdxsuA35KOPUfZNlBpljNN2A=="
+    Serie="F"
+    SubTotal="301.72"
+    TipoDeComprobante="I"
+    Total="350.00"
+    Version="4.0"
+    xmlns:cartaporte30="http://www.sat.gob.mx/CartaPorte30"
+    xmlns:cce11="http://www.sat.gob.mx/ComercioExterior11"
+    xmlns:cfdi="http://www.sat.gob.mx/cfd/4"
+    xmlns:donat="http://www.sat.gob.mx/donat"
+    xmlns:iedu="http://www.sat.gob.mx/iedu"
+    xmlns:implocal="http://www.sat.gob.mx/implocal"
+    xmlns:ine="http://www.sat.gob.mx/ine"
+    xmlns:leyendasFisc="http://www.sat.gob.mx/leyendasFiscales"
+    xmlns:ns8="http://www.sat.gob.mx/nomina12"
+    xmlns:pago20="http://www.sat.gob.mx/Pagos20"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd
+                        ">
+  <cfdi:InformacionGlobal
+      Año="2021"
+      Meses="01"
+      Periodicidad="03" />
+  <cfdi:CfdiRelacionados TipoRelacion="04">
+    <cfdi:CfdiRelacionado UUID="FFFFFFFF-9A9B-4632-9C5B-B8BB256A0D8C" />
+  </cfdi:CfdiRelacionados>
+  <cfdi:CfdiRelacionados TipoRelacion="04">
+    <cfdi:CfdiRelacionado UUID="5FB2822E-396D-4725-8521-CDC4BDD20CCF" />
+  </cfdi:CfdiRelacionados>
+  <cfdi:Emisor
+      Nombre="XENON INDUSTRIAL ARTICLES S DE CV"
+      RegimenFiscal="610"
+      Rfc="XIA190128J61" />
+  <cfdi:Receptor
+      DomicilioFiscalReceptor="03810"
+      Nombre="PUBLICO EN GENERAL"
+      RegimenFiscalReceptor="616"
+      Rfc="XAXX010101000"
+      UsoCFDI="G03" />
+  <cfdi:Conceptos>
+    <cfdi:Concepto
+        Cantidad="1"
+        ClaveProdServ="90101501"
+        ClaveUnidad="E48"
+        Descripcion="RESTAURANTE"
+        Descuento="0"
+        Importe="301.72"
+        ObjetoImp="02"
+        Unidad="SERVICIO"
+        ValorUnitario="301.72">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado
+              Base="301.72"
+              Importe="48.28"
+              Impuesto="002"
+              TasaOCuota="0.160000"
+              TipoFactor="Tasa" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos
+      TotalImpuestosRetenidos="0.00"
+      TotalImpuestosTrasladados="48.28">
+    <cfdi:Traslados>
+      <cfdi:Traslado
+          Base="301.72"
+          Importe="48.28"
+          Impuesto="002"
+          TasaOCuota="0.160000"
+          TipoFactor="Tasa" />
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+</cfdi:Comprobante>

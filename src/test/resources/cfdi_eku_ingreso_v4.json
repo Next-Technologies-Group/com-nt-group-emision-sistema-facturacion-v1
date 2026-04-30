@@ -1,0 +1,80 @@
+{
+    "cfdiDTO": {
+        "serie": "A",
+        "folio": "1",
+        "fecha": "2026-04-27T10:30:00",
+        "formaPago": "03",
+        "exportacion": "01",
+        "condicionesDePago": "CONTADO",
+        "granTotal": 11600.00,
+        "total": 11600.00,
+        "subTotal": 10000.00,
+        "descuento": 0,
+        "notas": "",
+        "moneda": "MXN",
+        "tipoCambio": 1,
+        "lugarExpedicion": "64000",
+        "tipoCfdi": "FACTURA",
+        "metodoPago": "PUE",
+        "emisor": {
+            "rfc": "EKU9003173C9",
+            "regimenFiscal": "601",
+            "nombre": "EMPRESA PRUEBAS EKU SA DE CV",
+            "facAtrAdquirente": null
+        },
+        "receptor": {
+            "rfc": "URE180429TM6",
+            "nombre": "RECEPTOR DE PRUEBA",
+            "numRegIdTrib": null,
+            "usoCFDI": "G03",
+            "residenciaFiscal": null,
+            "domicilioFiscal": "65000",
+            "regimenFiscal": "601",
+            "email": "receptor@prueba.com"
+        },
+        "conceptos": [
+            {
+                "cantidad": 1,
+                "claveUnidad": "H87",
+                "unidad": "Pieza",
+                "noIdentificacion": "001",
+                "descripcion": "Servicio de hospedaje - prueba EKU",
+                "valorUnitario": 10000.00,
+                "importe": 10000.00,
+                "descuento": 0,
+                "claveProdServ": "90111500",
+                "objetoImp": "02",
+                "impuestos": {
+                    "traslados": [
+                        {
+                            "base": 10000.00,
+                            "impuesto": "002",
+                            "tipoFactor": "Tasa",
+                            "tasaoCuota": 0.16,
+                            "importe": 1600.00
+                        }
+                    ],
+                    "retenciones": []
+                }
+            }
+        ],
+        "impuestos": {
+            "totalImpuestosRetenidos": 0,
+            "totalImpuestosTrasladados": 1600.00,
+            "retenciones": [],
+            "traslado": [
+                {
+                    "impuesto": "002",
+                    "tipoFactor": "Tasa",
+                    "tasaoCuota": 0.16,
+                    "importe": 1600.00,
+                    "base": 10000.00
+                }
+            ]
+        }
+    },
+    "claveProducto": "90111500",
+    "keyNameCertificado": "66a60d54-e677-3c02-949b-8583af347e3be92e6b62-0b01-3370-ad66-9ac18cb99234",
+    "certificado": null,
+    "certificadoPropio": false
+}
